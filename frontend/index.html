@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Smart Mirror</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid">
+    <section class="card">
+      <div class="label">Klokke</div>
+      <div id="clock" class="big">--:--</div>
+      <div id="date" class="muted">--</div>
+    </section>
+
+    <section class="card">
+      <div class="label">Vær</div>
+      <div id="weather" class="big">Laster...</div>
+      <div id="weatherDetails" class="muted"></div>
+    </section>
+
+    <section class="card span-2">
+      <div class="label">Nyheter</div>
+      <ul id="news" class="list"></ul>
+    </section>
+
+    <section class="card span-2">
+      <div class="label">Aksjer</div>
+      <div id="stocks" class="muted">Laster...</div>
+    </section>
+
+    <section class="card span-2">
+      <div class="label">Snakk til speilet</div>
+      <div class="row">
+        <button id="micBtn">🎙️ Start</button>
+        <button id="stopBtn" disabled>⏹ Stop</button>
+      </div>
+      <div class="muted">Du sa:</div>
+      <div id="heard" class="bubble">—</div>
+      <div class="muted">Svar:</div>
+      <div id="answer" class="bubble">—</div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
